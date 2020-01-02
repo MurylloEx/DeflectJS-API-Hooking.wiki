@@ -16,9 +16,9 @@ var hookQueue = [];
 hookStruct = deflect_create_hook(...);
 
 if (deflect_enqueue_hook(hookStruct, hookQueue) == DEFLECT_STATE_ENQUEUED){
-    //Succesful enqueued.
+    //Successful enqueued.
     if (deflect_dequeue_hook(hookStruct.Guid, hookQueue) == DEFLECT_STATE_DEQUEUED){
-        //Succesful dequeued.
+        //Successful dequeued.
         console.log(`Hook with Guid: ${hookStruct.Guid} dequeued!`);
     }
 }
