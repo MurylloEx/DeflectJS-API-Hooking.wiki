@@ -1,3 +1,4 @@
+Declaration:
 ```javascript
 /**Create a hook structure to be queued and after attached.
  * 
