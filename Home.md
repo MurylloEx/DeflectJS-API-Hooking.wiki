@@ -11,3 +11,10 @@ DeflectJS is an engine for global hooks in javascript that make easier create yo
 5. deflect_attach_hook(queueHook)
 6. deflect_detach_hook(queueHook)
 ```
+
+Load our hook engine in head tag.
+```html
+<script type="text/javascript" src="deflector/deflector.js"></script>
+```
+
+**NOTE: DeflectJS works only in javascript, the TypeScript version will be available soon.**
