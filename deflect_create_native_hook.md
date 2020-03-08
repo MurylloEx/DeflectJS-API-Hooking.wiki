@@ -17,9 +17,7 @@ var hookQueue = []; //Queue where our hook will be added.
 
 //Function that will replace the current window.alert
 function hookedAlert(text){
-    deflect_unpatch_original(hookStruct); //Unpatch the original function.
-    let result = window.alert("Hooked: " + text);
-    deflect_patch_original(hookStruct); //Patch again the original function.
+    let result = hookStruct.OriginalFunction("Hooked: " + text);
     return result;
 }
 
